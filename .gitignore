@@ -1,0 +1,15 @@
+# Python environments
+**/venv/
+**/myenv/
+**/.venv/
+
+# Python cache
+**/__pycache__/
+*.pyc
+
+# Machine learning artifacts
+*.pkl
+*.joblib
+
+# macOS files
+.DS_Store

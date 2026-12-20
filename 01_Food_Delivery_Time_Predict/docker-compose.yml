@@ -1,0 +1,20 @@
+
+services:
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    container_name: food_delivery_api
+    ports:
+      - "8000:8000"
+
+  streamlit:
+    build:
+      context: .
+      dockerfile: Dockerfile.streamlit
+    container_name: food_delivery_streamlit
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
